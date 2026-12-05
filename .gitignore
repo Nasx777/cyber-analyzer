@@ -1,1 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
 
+# Ambientes virtuais
+.venv/
+venv/
+
+# Configurações de IDE
+.idea/
+.vscode/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Arquivos de distribuição
+build/
+dist/
+*.egg-info/
+
+# Arquivos temporários
+*.tmp
+*.bak
